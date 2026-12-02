@@ -17,7 +17,7 @@ css: custom.css
 
 **2027**
 
-3.  Herrero-Solana, V., González-Salmón, E., & Robinson-Garcia, N. (2027). Inferring gender from author names with local LLMs: A multi-model evaluation. Journal of Informetrics, 21(1), 101906. [DOI](https://doi.org/10.1016/j.joi.2026.101906) - [Preprint](https://doi.org/10.5281/zenodo.18610103)
+3.  Herrero-Solana, V., González-Salmón, E., & Robinson-Garcia, N. (2027). Inferring gender from author names with local LLMs: A multi-model evaluation. Journal of Informetrics, 21(1), 101906. [DOI](https://doi.org/10.1016/j.joi.2026.101906) - [Preprint](https://doi.org/10.5281/zenodo.18610103) - [Data + Code](https://doi.org/10.5281/zenodo.20387902)
 
 4.  Ramos-Vielba, I., Robinson-Garcia, N., & Paneque, P. (accepted). La reforma de la evaluación de la investigación: un marco experimental para el cambio institucional en ANECA. Revista Española de Documentación Científica
 
