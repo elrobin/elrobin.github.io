@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.8.25">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -11,16 +11,10 @@
 
 <title>Nicolas Robinson-Garcia</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,13 +36,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8aff4bf83af994a4ebca5694e084b0f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a80767c922be8a27173f2a5b49adfb4f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
@@ -89,9 +84,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-engines','listing-language','listing-draft-mode','listing-freeze','listing-title-block-banner','listing-title','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-toc','listing-bibliography','listing-lightbox',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-language','listing-draft-mode','listing-freeze','listing-title-block-banner','listing-title','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-toc','listing-bibliography','listing-lightbox',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-engines","listing-language","listing-draft-mode","listing-freeze","listing-title-block-banner","listing-title","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-toc","listing-bibliography","listing-lightbox"],
+      searchColumns: ["listing-project","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-language","listing-draft-mode","listing-freeze","listing-title-block-banner","listing-title","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-toc","listing-bibliography","listing-lightbox"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -117,9 +112,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-engines','listing-language','listing-draft-mode','listing-freeze','listing-title-block-banner','listing-title','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-toc','listing-bibliography','listing-lightbox',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-project','listing-description-meta','listing-author-meta','listing-website','listing-format','listing-language','listing-draft-mode','listing-freeze','listing-title-block-banner','listing-title','listing-author','listing-date','listing-categories','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-toc','listing-bibliography','listing-lightbox',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-engines","listing-language","listing-draft-mode","listing-freeze","listing-title-block-banner","listing-title","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-toc","listing-bibliography","listing-lightbox"],
+      searchColumns: ["listing-project","listing-description-meta","listing-author-meta","listing-website","listing-format","listing-language","listing-draft-mode","listing-freeze","listing-title-block-banner","listing-title","listing-author","listing-date","listing-categories","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-toc","listing-bibliography","listing-lightbox"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -144,7 +139,7 @@ ul.task-list li input[type="checkbox"] {
 
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -189,6 +184,8 @@ window.Quarto = {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Nicolas Robinson-Garcia</span>
     </a>
@@ -313,8 +310,8 @@ window.Quarto = {
 <div id="listing-latest-post" class="quarto-listing quarto-listing-container-custom">
 <div class="latest-news">
   <span class="latest-news-label">Latest news</span>
-  <a href="./posts/2026-11-26-stellenbosh/index.html">University rankings are back</a>
-  <span class="latest-news-date">26 November 2026</span>
+  <a href="./posts/2026-12-10-evaluacion-en-tiempos-de-ia/index.html">La evaluación en los tiempos de la IA Generativa</a>
+  <span class="latest-news-date">10 December 2026</span>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -327,11 +324,11 @@ window.Quarto = {
 <div id="listing-recent-posts" class="quarto-listing quarto-listing-container-custom">
 <ul class="recent-posts">
 
+  <li><a href="./posts/2026-11-26-stellenbosh/index.html">University rankings are back</a><span class="recent-posts-date">26 Nov 2026</span></li>
+
   <li><a href="./posts/2026-10-26-iran-aneca/index.html">Transitioning from JIFs to CoARA: How are evaluators coping with it?</a><span class="recent-posts-date">26 Oct 2026</span></li>
 
   <li><a href="./posts/2026-10-06-srip-launch/index.html">La Comisión Europea presenta el informe SRIP 2026</a><span class="recent-posts-date">6 Oct 2026</span></li>
-
-  <li><a href="./posts/2026-09-25-mobilis/index.html">MOBILIS - EU funds a project on scientific mobility and research trajectories</a><span class="recent-posts-date">25 Sep 2026</span></li>
 
 </ul>
 <p class="recent-posts-all"><a href="posts.html">All posts →</a></p>

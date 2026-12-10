@@ -16,8 +16,62 @@
 <height>123</height>
 <width>144</width>
 </image>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Wed, 25 Nov 2026 23:00:00 GMT</lastBuildDate>
+<generator>quarto-1.8.25</generator>
+<lastBuildDate>Wed, 09 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>La evaluación en los tiempos de la IA Generativa</title>
+  <dc:creator>N. Robinson-Garcia; D. Torres-Salinas</dc:creator>
+  <link>https://elrobin.github.io/posts/2026-12-10-evaluacion-en-tiempos-de-ia/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://elrobin.github.io/posts/2026-12-10-evaluacion-en-tiempos-de-ia/robot-love.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="545"></p>
+</figure>
+</div>
+<p><em>Texto publicado en un ThinkEPI el 9 de diciembre de 2026 en la lista de distribución de Iwetel.</em></p>
+<p><strong>1. La IA como contrarreforma</strong></p>
+<p>La posición actual de gran parte de las instituciones europeas en relación a la evaluación de la ciencia y de carreras investigadoras se plasma en la <strong>Coalition for Advancing Research Assessment</strong> (CoARA). En ella se habla de la importancia de devolver el control de los procesos evaluativos a juicio de los expertos. Se habla de valorar la diversidad de productos de investigación, así como la diversidad de perfiles y trayectorias científicas. CoARA comenzó su andadura oficial en enero de 2022, basándose en gran medida en iniciativas y manifiestos anteriores como el Manifiesto de Leiden o DORA. La primera versión de <em>ChatGPT</em> se lanzó en noviembre de ese mismo año. Difícil prever en ese momento un fenómeno tan disruptor en el mundo como la IA Generativa. En esta breve nota queremos reflexionar sobre dos aspectos clave que consideramos están poniendo patas a arriba al mundo de la evaluación científica:</p>
+<p><strong>1) CoARA y el <em>timing</em>.</strong> No puede ser más paradójico que un movimiento cuya baza y principal herramienta para promover el cambio en la evaluación, puje por el formato de las narrativas a fin de abandonar el uso irreflexivo e irresponsable de las métricas, y justo ese mismo año se lance un software capaz precisamente de eso: de escupir narrativas de manera irreflexiva y (dependiendo del usuario) irresponsable.</p>
+<p><strong>2) El uso de la IA y la respuesta de las agencias evaluadoras.</strong> La irrupción de ChatGPT a finales de 2022 y principios de 2023 fue apabullante, pero incluso entonces, nadie podría prever que un software empeñado en hacernos creer que Pedro Sánchez tenía barba (<strong>Pérez Colomé</strong>, 2023) pudiera poner en jaque al mundo de la evaluación, como discutiremos a continuación.</p>
+<p>Estamos a finales de 2026, han pasado cuatro años ya desde que CoARA y la IA generativa aparecieron. Los efectos disruptores de lA así como los cambios en el sistema evaluativo nacional ya se están sintiendo. Dado este periodo prudencial, creemos importante discutir hasta qué punto habría que revisitar el modelo de evaluación que estamos reformando y si conviene cuestionar nuevamente las premisas de dicha reforma ante estos cambios tecnológicos.</p>
+<p>Por un lado, la IA Generativa trae la promesa de acelerar el descubrimiento científico. Ya en el mes de octubre OpenAI ha publicado la resolución de más de 370 problemas matemáticos (<strong>Chang y Roberts</strong>, 2026) y se anima incluso a invitar a académicos a seguir avanzando en la resolución de IA supervisada (<strong>OpenAI</strong>, 2026). Pero claro, sólo en las áreas que no requieran trabajo de campo o se muevan en el entorno digital. Por otro lado, incluso en aquellos aspectos transversales más básicos como son la escritura académica o el análisis cuantitativo de datos, pueden surgir serios problemas de integridad (<strong>Cohen y Moher</strong>, 2025) como de capacidad de los propios investigadores para desarrollar discursos académicos coherentes (<strong>Gönülal, Güçlü y Salih Güçlü</strong>, 2026). Y lo más preocupante de cara a la evaluación, supone una producción a escala industrial de propuestas de investigación, que deben ser supervisadas por alguien.</p>
+<p>&nbsp;<strong>2. Los cambios que trae la IA</strong></p>
+<p>Aquí nos centramos en tres aspectos principalmente, intentando ver tanto lo bueno como lo malo:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Abaratamiento de la producción científica.</strong> Tal vez el más obvio e inmediato. La capacidad de la IA generativa para producir texto (sea inteligible o no) es ilimitada. Esto tiene consecuencias positivas y negativas. El nivel de inglés de los no angloparlantes ha pegado un subidón tremendo en un tiempo récord. La capacidad de estos sistemas para estructurar, ordenar y dotar de claridad a textos e ideas caóticos y confusos también es evidente. Esto amplifica nuestra capacidad de comunicación (escrita, eso sí) y facilita nuestra integración en la conversación global de la ciencia. Sin embargo, también potencia la producción de trabajos formalmente impecables de muy dudosa calidad que pueden pasar por los filtros de la evaluación y acabar siendo publicados.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Aceleración de los descubrimientos e hiperproductividad.</strong> Intentando ver el vaso medio lleno, aquí nos hacemos eco de los movimientos más recientes que está teniendo la <strong>European Research Council</strong>, que ya desde un primer momento abrazó el uso de la IA generativa como herramienta para potenciar y acelerar los procesos de descubrimiento científico (<strong>European Research Council</strong>, 2023). Obviamente se incluye en dicho comunicado el requerimiento de responsabilidad por el investigador que firma los trabajos y las ideas que en ellos se plasmen. Sin embargo, mientras sí que permite ‘vitaminar’ la capacidad de los investigadores para generar ciencia de primer nivel, indica claramente la prohibición de usar la IA generativa para evaluar dichas propuestas.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Crédito científico.</strong> Tal vez uno de los puntos más controvertidos y que también comenzó a hacer estragos desde el minuto uno. Ya se pronunciaron los editores y sociedades científicas para señalar que la IA generativa no puede tener la autoría de una invención. Sin embargo, está claro de que su papel es mucho más relevante en los resultados de investigación que el de una calculadora o un software avanzado de análisis de datos. En este sentido, <strong>Anderson</strong> (2026) avisa del efecto que puede tener la popularización de la IA agéntica cuando se use de manera extensa para realizar tareas de investigación prolongadas de forma autónoma. En este mismo texto habla sobre un crecimiento en la autoría única. Será interesante ver cómo su incidencia se refleja en las contribuciones para autores cada vez más comunes en las revistas gracias a la taxonomía CRediT (<strong>González</strong> et al., 2026)</p>
+<p><strong>3. ¿Qué supone esto para la evaluación?</strong></p>
+<p>Y este es el quid de la cuestión. En las últimas convocatorias de contratos posdoctorales Marie Sklodowska-Curie, se ha experimentado un crecimiento del 142% (<strong>Grove</strong>, 2026), lo que apunta a un abaratamiento en la capacidad de producir solicitudes que apunta directamente al uso de la IA. Esta avalancha de solicitudes no tardará en llegar a España, habrá que ver la nueva convocatoria de proyectos de la Agencia Estatal de Investigación cómo se da, o si la inclusión de la solicitud de proyecto en la convocatoria Ramón y Cajal reduce o no el número de solicitudes, ahora que el trabajo formal de sentarse a redactar un proyecto (sea bueno o malo) puede automatizarse en gran medida. En este sentido, apuntamos a varias implicaciones serias que afectan directamente al mundo de la evaluación.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Las fuentes de información y el peso de la cobertura.</strong> En los últimos años, la bibliometría y la evaluación han dado un cambio radical del elitismo que proclamaban <em>Web of Science</em> o <em>Scopus</em> con su selección de revistas ‘top’ a <em>OpenAlex</em> o <em>Google Scholar</em> y sus laxos filtros de indexación. Si bien esta apertura acababa con sesgos históricamente denunciados en la literatura, nada sale gratis. Muchos problemas ya están saliendo como la calidad de los metadatos o, tal vez más grave, la presencia de revistas depredadoras (que también están en <em>WoS</em> o <em>Scopus</em>). Es tal la apuesta que organizaciones tan importantes como la NWO en Países Bajos han cancelado su suscripción a <em>WoS</em> y <em>Scopus.</em> Sin embargo, a mayor abaratamiento en la producción, mayor generación de ruido pseudocientífico, por lo que una posible reacción puede ser volver a listas cerradas de revistas con ‘pedigrí’ que permitan un mayor control, con el peligro que ello entrañaría de volver a los problemas del pasado.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>La saturación del sistema de evaluación por expertos.</strong> Ya sea revistas, acreditaciones o propuestas de proyectos. El sistema de revisión por pares ha llegado ya a un punto de crisis terminal. El apabullante número de manuscritos y propuestas a revisar excede el tiempo, número y capacidad de evaluadores a revisar todo esto. Muchos hablan de la IA como solución<sup>[1]</sup>, pero tal vez apagar fuego con fuego no sea la solución más adecuada. CoARA promueve precisamente la evaluación por expertos por dos razones fundamentales: la responsabilidad y la transparencia. Si la respuesta a la hiperproducción por IA es la hiperevaluación por IA volvemos nuevamente a sistemas opacos y ciertamente irresponsables.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>El modelo de financiación de proyectos.</strong> Muy vinculado con el punto anterior, pero también afectado por otros factores como la escasez de recursos. El principal sistema de financiación de la ciencia que hemos ideado aquí y en el resto del mundo es el de la financiación por proyectos. La escasez en la financiación hace que el investigador busque distintos canales de financiación, multiplicando el tiempo que dedica a la solicitud de proyectos. Las solicitudes se multiplican gracias a la IA, pero no el número de concesiones, volviendo el proceso aún más competitivo de lo que ya era. Por ahí se habla de financiar a personas y no proyectos, introducir mecanismos de lotería o el café para todos (<strong>Rees</strong> y <strong>Wilsdon</strong>, 2026), ninguna de esas opciones pinta bien.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Colaboración y entrada de investigadores noveles.</strong> Un tema que me parece especialmente relevante es el del efecto en las dinámicas de colaboración que tendrá la IA Generativa. Seguramente el reemplazo laboral en la academia se resentirá en primera instancia, en los puestos técnicos y contratos predoctorales, que surgen para dar apoyo a equipos de investigación en la consecución de proyectos. Pagar 20 euros al mes por una suscripción frente a obtener financiación para contratar y luego formar y gestionar a potenciales investigadores es mucho más beneficioso en el corto plazo, pero si éste va a ser el modo de trabajar del futuro, habría que repensar la puerta de entrada a la academia de los más jóvenes que suele ser a través de este tipo de contratos.</p>
+<p><strong>4. Cerramos el chiringuito</strong></p>
+<p>Todo esto tiene implicaciones muy importantes para un sistema que está en reformas en este momento. Tal vez CoARA, tal y como se diseñó, estaba bien pensada para le contexto en el que nació. Pero está claro que muchas cosas han pasado en poco tiempo. Antes que dedicarnos a leer IA narrativa para evaluar currículos y proyectos o, peor aún, ser meros intermediarios entre IAs que hablan entre sí, convendría revisar este nuevo mundo en el que nos adentramos. Intentar mantener a flote un barco que se hunde tal vez no sea el modo más acertado. El objetivo no debe ser el de atajar los pequeños incendios que va creando la IA generativa en el corto plazo, sino pensar a medio y largo plazo para analizar hasta qué punto estos cambios ponen en crisis nuestro actual modelo de evaluación y gestión de la ciencia.</p>
+<section id="referencias" class="level1">
+<h1><strong>Referencias</strong></h1>
+<p><strong>Anderson, Martin</strong> (28 de octubre, 2026). “The Rise of the Lone Scientist Under Agentic AI”. <em>Unite.AI</em> <a href="https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/" class="uri">https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/</a></p>
+<p><strong>Chang, Kenneth; Roberts, Siobhan</strong> (6 de octubre, 2026). “OpenAI Releases Findings on 377 Math Problems, Further Roiling Field”. <em>The New York Times</em>. <a href="https://www.nytimes.com/2026/10/06/science/openai-math-problems.html" class="uri">https://www.nytimes.com/2026/10/06/science/openai-math-problems.html</a></p>
+<p><strong>EU Science &amp; Innovation</strong>. (2026, octubre 1). <em>Science, research and innovation performance of the EU 2026 (Morning sessions)</em> [Video recording]. <a href="https://www.youtube.com/watch?v=dmtMoMwEN3o" class="uri">https://www.youtube.com/watch?v=dmtMoMwEN3o</a></p>
+<p><strong>González-Salmón, Elvira; Di Césare, Victoria; Xiao, Aoxia; Robinson-Garcia, Nicolas</strong> (2026). “Beyond authorship: Analyzing disciplinary differences of contribution statements using the CRediT taxonomy”. <em>Scientometrics</em>, 131, 1415-1436. https://doi.org/10.1007/s11192-026-05582-5</p>
+<p><strong>Grove, Jack</strong> (2026, abril 27). “Research funders ‘flooded with AI-assisted applications’”. <em>Times Higher Education (THE)</em>. https://www.timeshighereducation.com/news/research-funders-flooded-ai-assisted-applications</p>
+<p><strong>OpenAI</strong> (26 de octubre, 2026). <em>Colaborar con las comunidades académicas para construir conocimiento científico</em>. <a href="https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode" class="uri">https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode</a></p>
+<p><strong>Pérez Colomé, Jordi</strong> (10 de febrero, 2023). “‘No estoy como una chota, Pedro Sánchez tiene barba’. La inteligencia artificial de Bing pierde los papeles”. <em>El País</em>. <a href="https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html" class="uri">https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html</a></p>
+<p><strong>Rees, Geraint; Wilsdon, James</strong> (2026). “Could agentic AI topple grant-funding systems?” <em>Nature, 652</em>(8112), 1119-1121. <a href="https://doi.org/10.1038/d41586-026-01297-y" class="uri">https://doi.org/10.1038/d41586-026-01297-y</a></p>
+<p><sup>[1]</sup> Increíble la herramienta de <em>Deep Review</em> &nbsp;de Google: <a href="https://research.google/deepreview/" class="uri">https://research.google/deepreview/</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>gibberish</category>
+  <guid>https://elrobin.github.io/posts/2026-12-10-evaluacion-en-tiempos-de-ia/</guid>
+  <pubDate>Wed, 09 Dec 2026 23:00:00 GMT</pubDate>
+</item>
 <item>
   <title>University rankings are back</title>
   <dc:creator>N. Robinson-Garcia</dc:creator>
@@ -308,7 +362,7 @@
 </figure>
 </div>
 <p>Este texto se publicó originariamente como <a href="https://listserv.rediris.es/cgi-bin/wa?A2=IWETEL;343cd594.2511c&amp;S=">una nota para ThinkEPI lanzada a la lista de mailing IWETEL</a>. Lo reproduzco a continuación para quien sea de interés.</p>
-<p>Las acciones impulsadas por la ANECA desde que su adhesión a CoARA en 2023 no se orientan únicamente a una reforma de criterios del sistema nacional de evaluación, sino que buscan promover un cambio cultural en la ciencia española basado en valores como la inclusión, la transparencia y la responsabilidad <span class="citation" data-cites="blanco-palencia2024">(Blanco-Palencia et al. 2024)</span>. Sin embargo, cualquier debate sobre estas cuestiones tiene inevitablemente a replegarse en torno a criterios, baremos e indicadores. Así, se confunde la naturaleza de estos indicadores, mezclando aquellos dirigidos a medir el impacto científico (p.&nbsp;ej., citas), con los que evalúan la visibilidad (p.&nbsp;ej., indexación o factores de impacto), o la accesibilidad (p.&nbsp;ej., acceso abierto), presentándolos como criterios antagónicos cuando en realidad responden a lógicas distintas.</p>
+<p>Las acciones impulsadas por la ANECA desde que su adhesión a CoARA en 2023 no se orientan únicamente a una reforma de criterios del sistema nacional de evaluación, sino que buscan promover un cambio cultural en la ciencia española basado en valores como la inclusión, la transparencia y la responsabilidad <span class="citation" data-cites="blanco-palencia2024">(Blanco-Palencia, Paneque, and Ramos-Vielba 2024)</span>. Sin embargo, cualquier debate sobre estas cuestiones tiene inevitablemente a replegarse en torno a criterios, baremos e indicadores. Así, se confunde la naturaleza de estos indicadores, mezclando aquellos dirigidos a medir el impacto científico (p.&nbsp;ej., citas), con los que evalúan la visibilidad (p.&nbsp;ej., indexación o factores de impacto), o la accesibilidad (p.&nbsp;ej., acceso abierto), presentándolos como criterios antagónicos cuando en realidad responden a lógicas distintas.</p>
 <p>Esta confusión responde a una excesiva simplificación de lo que es un proceso complejo del que participan múltiples actores. Actores que inciden en distintos momentos en los resultados del proceso evaluativo. También contribuye a la confusión una definición vaga de los objetivos que pretende alcanzar cada una de las herramientas evaluativas de las que dispone el sistema español (sexenios, acreditaciones) que además ha ido mutando con el tiempo (complemento salarial, horas de docencia, etc.).</p>
 <p>En esta nota me gustaría proponer un marco analítico general que aporte claridad y dé una visión holística a la hora de analizar el éxito de la reforma evaluativa e identificar los puntos críticos o de mayor tensión. Con ello espero que este marco enriquezca las discusiones y lleven a un diálogo útil, más alejado de los instrumentos (baremos e indicadores) y centrado en los procesos. Este modelo se basa en cuatro niveles de implementación: el nivel estratégico, en el que se desarrollan los objetivos generales de la reforma; el nivel operativo o procedimental, en el que se diseña el sistema de evaluación y las herramientas a emplear; el nivel de implementación, que tiene lugar en el momento en el que se aplican dichos instrumentos; y, por último, el nivel de resultados, que aborda los efectos observables de dicha reforma. A continuación, detallo el marco y describo detenidamente cada uno de los niveles.</p>
 <section id="delegación-y-control" class="level2">
@@ -350,9 +404,9 @@
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-blanco-palencia2024" class="csl-entry">
-Blanco-Palencia, María, Pilar Paneque, and Irene Ramos-Vielba. 2024. <em>Plan de Acción 2024-2027. En El Marco de La Coalición Para El Avance de La Evaluación de La Investigación (CoARA)</em>. <a href="https://www.aneca.es/documents/20123/205902/Plan+de+Acción+CoARA_ANECA-final.pdf">https://www.aneca.es/documents/20123/205902/Plan+de+Acción+CoARA_ANECA-final.pdf</a>.
+Blanco-Palencia, María, Pilar Paneque, and Irene Ramos-Vielba. 2024. <span>“Plan de Acción 2024-2027. En El Marco de La Coalición Para El Avance de La Evaluación de La Investigación (CoARA).”</span> <a href="https://www.aneca.es/documents/20123/205902/Plan+de+Acción+CoARA_ANECA-final.pdf">https://www.aneca.es/documents/20123/205902/Plan+de+Acción+CoARA_ANECA-final.pdf</a>.
 </div>
 <div id="ref-lamont2009" class="csl-entry">
 Lamont, Michèle. 2009. <em>How Professors Think</em>. Harvard University Press.
@@ -419,24 +473,24 @@ Torres-Salinas, Daniel, Enrique Orduña-Malea, Ángel Delgado-Vázquez, Juan Gor
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-gauffriau2020" class="csl-entry">
-Gauffriau, Marianne. 2020. <span>“Counting Methods Introduced into the Bibliometric Research Literature 1970-2018: A Review.”</span> <em>arXiv:2012.04986 [Cs]</em>, December 9. <a href="http://arxiv.org/abs/2012.04986">http://arxiv.org/abs/2012.04986</a>.
+Gauffriau, Marianne. 2020. <span>“Counting Methods Introduced into the Bibliometric Research Literature 1970-2018: A Review.”</span> <em>arXiv:2012.04986 [Cs]</em>, December. <a href="http://arxiv.org/abs/2012.04986">http://arxiv.org/abs/2012.04986</a>.
 </div>
 <div id="ref-gonzález-salmón" class="csl-entry">
-González-Salmón, Elvira, Victoria Di Césare, Aoxia Xiao, and Nicolas Robinson-Garcia. n.d. <em>Beyond authorship: Analyzing disciplinary patterns of contribution statements using the CRediT taxonomy</em>. <a href="https://doi.org/10.5281/zenodo.14168888">https://doi.org/10.5281/zenodo.14168888</a>.
+González-Salmón, Elvira, Victoria Di Césare, Aoxia Xiao, and Nicolas Robinson-Garcia. n.d. <span>“Beyond authorship: Analyzing disciplinary patterns of contribution statements using the CRediT taxonomy.”</span> <a href="https://doi.org/10.5281/zenodo.14168888">https://doi.org/10.5281/zenodo.14168888</a>.
 </div>
 <div id="ref-robinson-garcia2020" class="csl-entry">
-Robinson-Garcia, Nicolas, Rodrigo Costas, Cassidy R Sugimoto, Vincent Larivière, and Gabriela F Nane. 2020. <span>“Task Specialization Across Research Careers.”</span> <em>eLife</em> 9 (October): e60586. <a href="https://doi.org/10.7554/eLife.60586">https://doi.org/10.7554/eLife.60586</a>.
+Robinson-Garcia, Nicolas, Rodrigo Costas, Cassidy R Sugimoto, Vincent Larivière, and Gabriela F Nane. 2020. <span>“Task Specialization Across Research Careers.”</span> Edited by Peter Rodgers and Allison Morgan. <em>eLife</em> 9 (October): e60586. <a href="https://doi.org/10.7554/eLife.60586">https://doi.org/10.7554/eLife.60586</a>.
 </div>
 <div id="ref-robinson-garcia2025" class="csl-entry">
-Robinson-Garcia, Nicolas, Julia Melkers, Alick Bird, and Erin Leahey. 2025. <em>Exploring the social organization of the sciences</em>. May 21. <a href="https://doi.org/10.5281/zenodo.15479476">https://doi.org/10.5281/zenodo.15479476</a>.
+Robinson-Garcia, Nicolas, Julia Melkers, Alick Bird, and Erin Leahey. 2025. <span>“Exploring the social organization of the sciences,”</span> May. <a href="https://doi.org/10.5281/zenodo.15479476">https://doi.org/10.5281/zenodo.15479476</a>.
 </div>
 <div id="ref-walsh2015" class="csl-entry">
-Walsh, John P., and You-Na Lee. 2015. <span>“The Bureaucratization of Science.”</span> <em>Research Policy</em> 44 (8): 1584–600. <a href="https://doi.org/10.1016/j.respol.2015.04.010">https://doi.org/10.1016/j.respol.2015.04.010</a>.
+Walsh, John P., and You-Na Lee. 2015. <span>“The Bureaucratization of Science.”</span> <em>Research Policy</em> 44 (8): 1584–1600. <a href="https://doi.org/10.1016/j.respol.2015.04.010">https://doi.org/10.1016/j.respol.2015.04.010</a>.
 </div>
 <div id="ref-whitley2000" class="csl-entry">
-Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford University Press.
+Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford: Oxford University Press.
 </div>
 </div></section></div> ]]></description>
   <category>gibberish</category>
@@ -472,7 +526,7 @@ Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Scie
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-lamont2009" class="csl-entry">
 Lamont, Michèle. 2009. <em>How Professors Think</em>. Harvard University Press.
 </div>
@@ -659,9 +713,9 @@ Lamont, Michèle. 2009. <em>How Professors Think</em>. Harvard University Press.
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-whitley2000" class="csl-entry">
-Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford University Press.
+Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford: Oxford University Press.
 </div>
 </div></section></div> ]]></description>
   <category>talks</category>
@@ -737,7 +791,7 @@ Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Scie
 <p>Here some notes for some of the papers I am reading.</p>
 <p><strong>Cronin, B. (2001). Hyperauthorship: A postmodern perversion or evidence of a structural shift in scholarly communication practices? <em>Journal of the American Society for Information Science and Technology</em>, <em>52</em>(7), 558–569. <a href="https://doi.org/10.1002/asi.1097" class="uri">https://doi.org/10.1002/asi.1097</a></strong></p>
 <p>He focuses on the issues arising in biomedical sciences with regard to honorary authorship and authorship inflation. Takes a historical perspective, from the birth of scientific authorship to the development of the current scientific publishing system. It discusses disciplinary differences on authorship order. Authorship is tied to credit and responsibility, but also is linked with an individualistic notion and not a collective endeavour which is an anachronistic conception of science.</p>
-<p>Collaboration becomes a reality especially after WWII, with the expansion of ‘big science’ which required funding, infrastructure and coordination and management. Currently it is the norm, with some fields and projects requiring the development of an internal structure and division of labour while others are more informal levels of collaboration. He mentions the suggestion by <span class="citation" data-cites="rennie1997">(Rennie et al. 1997)</span> of abandoning the concept of author in favour of alternatives such as contributor or guarantor. As we know this proposal later gained track within the biomedical sciences with the <a href="https://credit.niso.org/">CRediT taxonomy</a> becoming a NISO standard more than 15 years later <span class="citation" data-cites="allen2014">(Allen et al. 2014)</span>. This has to do with the inefficacy of the initial solution proposed by ICMJE which was to make all authors responsible of the complete content of a paper.</p>
+<p>Collaboration becomes a reality especially after WWII, with the expansion of ‘big science’ which required funding, infrastructure and coordination and management. Currently it is the norm, with some fields and projects requiring the development of an internal structure and division of labour while others are more informal levels of collaboration. He mentions the suggestion by <span class="citation" data-cites="rennie1997">(Rennie, Yank, and Emanuel 1997)</span> of abandoning the concept of author in favour of alternatives such as contributor or guarantor. As we know this proposal later gained track within the biomedical sciences with the <a href="https://credit.niso.org/">CRediT taxonomy</a> becoming a NISO standard more than 15 years later <span class="citation" data-cites="allen2014">(Allen et al. 2014)</span>. This has to do with the inefficacy of the initial solution proposed by ICMJE which was to make all authors responsible of the complete content of a paper.</p>
 <p>Still, Cronin is critical with this proposal because it is still difficult to enforce responsibility in cases of what he terms <em>hyperauthorship</em>. He entertains the idea of using the ‘Acknowledgements’ section for contributions of second order, but recognizes also its limitations. Finally, he discusses the HEP model where all the recognition and authorship discussions are ridden internally, while an external observer would be incapable of administrating credit through authorship.</p>
 <p><strong>Walsh, J. P., &amp; Lee, Y.-N. (2015). The bureaucratization of science. <em>Research Policy</em>, <em>44</em>(8), 1584–1600. <a href="https://doi.org/10.1016/j.respol.2015.04.010" class="uri">https://doi.org/10.1016/j.respol.2015.04.010</a></strong></p>
 <p>This paper examines how scientific teams organize internally based on their size, interdisciplinarity and task interdependence. It uses organizational theory (similarly to <span class="citation" data-cites="whitley2000">(Whitley 2000)</span>) and emphasizes the importance of internal structure to ensure a successful performance. They make some interesting points, such as the changes on the training model of scientists from the apprentice-model kind of model suggested by <span class="citation" data-cites="laudel2008">(Laudel and Gläser 2008)</span> (although not cited in the paper) to an industrialized model of scientific careers with more of a professor-employer kind of model. Again they bring up the misalignment between credit allocation and multiauthorship.</p>
@@ -745,7 +799,7 @@ Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Scie
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0">
 <div id="ref-allen2014" class="csl-entry">
 Allen, Liz, Jo Scott, Amy Brand, Marjorie Hlava, and Micah Altman. 2014. <span>“Publishing: Credit Where Credit Is Due.”</span> <em>Nature</em> 508 (7496): 312–13. <a href="https://doi.org/10.1038/508312a">https://doi.org/10.1038/508312a</a>.
 </div>
@@ -756,7 +810,7 @@ Laudel, Grit, and Jochen Gläser. 2008. <span>“From Apprentice to Colleague: T
 Rennie, Drummond, Veronica Yank, and Linda Emanuel. 1997. <span>“When Authorship Fails: A Proposal to Make Contributors Accountable.”</span> <em>JAMA</em> 278 (7): 579–85. <a href="https://doi.org/10.1001/jama.1997.03550070071041">https://doi.org/10.1001/jama.1997.03550070071041</a>.
 </div>
 <div id="ref-whitley2000" class="csl-entry">
-Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford University Press.
+Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Sciences</em>. 2nd ed. Oxford: Oxford University Press.
 </div>
 </div></section></div> ]]></description>
   <category>reviews</category>

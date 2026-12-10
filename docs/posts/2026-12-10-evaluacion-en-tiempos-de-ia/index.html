@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Nicolas Robinson-Garcia">
+<meta name="dcterms.date" content="2026-12-10">
+<meta name="description" content="Nicolas Robinson-Garcia. Associate professor in bibliometrics and research evaluation at the University of Granada.">
+
+<title>La evaluación en los tiempos de la IA Generativa – Nicolas Robinson-Garcia</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-a80767c922be8a27173f2a5b49adfb4f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;family=Playfair+Display:wght@400;500&amp;display=swap" rel="stylesheet">
+
+
+
+<link rel="stylesheet" href="../../custom.css">
+<meta property="og:title" content="La evaluación en los tiempos de la IA Generativa – Nicolas Robinson-Garcia">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://elrobin.github.io/posts/2026-12-10-evaluacion-en-tiempos-de-ia/robot-love.jpg">
+<meta property="og:site_name" content="Nicolas Robinson-Garcia">
+<meta name="twitter:title" content="La evaluación en los tiempos de la IA Generativa – Nicolas Robinson-Garcia">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://elrobin.github.io/posts/2026-12-10-evaluacion-en-tiempos-de-ia/robot-love.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Nicolas Robinson-Garcia</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="../../projects.html">
+ <span class="dropdown-text">Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../../publications.html">
+ <span class="dropdown-text">Publications</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../outreach.html"> 
+<span class="menu-text">Outreach</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../posts.html"> 
+<span class="menu-text">Do not read</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/nicolasrobinson/"> <i class="bi bi-linkedin" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/elrobin" target="_blank"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/nrobinsongarcia.bsky.social" target="_blank"> 
+<span class="menu-text"><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../posts.xml" target="_blank"> <i class="bi bi-rss" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#referencias" id="toc-referencias" class="nav-link active" data-scroll-target="#referencias"><strong>Referencias</strong></a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">La evaluación en los tiempos de la IA Generativa</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">gibberish</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>N. Robinson-Garcia; D. Torres-Salinas </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 10, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="robot-love.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" width="545"></p>
+</figure>
+</div>
+<p><em>Texto publicado en un ThinkEPI el 9 de diciembre de 2026 en la lista de distribución de Iwetel.</em></p>
+<p><strong>1. La IA como contrarreforma</strong></p>
+<p>La posición actual de gran parte de las instituciones europeas en relación a la evaluación de la ciencia y de carreras investigadoras se plasma en la <strong>Coalition for Advancing Research Assessment</strong> (CoARA). En ella se habla de la importancia de devolver el control de los procesos evaluativos a juicio de los expertos. Se habla de valorar la diversidad de productos de investigación, así como la diversidad de perfiles y trayectorias científicas. CoARA comenzó su andadura oficial en enero de 2022, basándose en gran medida en iniciativas y manifiestos anteriores como el Manifiesto de Leiden o DORA. La primera versión de <em>ChatGPT</em> se lanzó en noviembre de ese mismo año. Difícil prever en ese momento un fenómeno tan disruptor en el mundo como la IA Generativa. En esta breve nota queremos reflexionar sobre dos aspectos clave que consideramos están poniendo patas a arriba al mundo de la evaluación científica:</p>
+<p><strong>1) CoARA y el <em>timing</em>.</strong> No puede ser más paradójico que un movimiento cuya baza y principal herramienta para promover el cambio en la evaluación, puje por el formato de las narrativas a fin de abandonar el uso irreflexivo e irresponsable de las métricas, y justo ese mismo año se lance un software capaz precisamente de eso: de escupir narrativas de manera irreflexiva y (dependiendo del usuario) irresponsable.</p>
+<p><strong>2) El uso de la IA y la respuesta de las agencias evaluadoras.</strong> La irrupción de ChatGPT a finales de 2022 y principios de 2023 fue apabullante, pero incluso entonces, nadie podría prever que un software empeñado en hacernos creer que Pedro Sánchez tenía barba (<strong>Pérez Colomé</strong>, 2023) pudiera poner en jaque al mundo de la evaluación, como discutiremos a continuación.</p>
+<p>Estamos a finales de 2026, han pasado cuatro años ya desde que CoARA y la IA generativa aparecieron. Los efectos disruptores de lA así como los cambios en el sistema evaluativo nacional ya se están sintiendo. Dado este periodo prudencial, creemos importante discutir hasta qué punto habría que revisitar el modelo de evaluación que estamos reformando y si conviene cuestionar nuevamente las premisas de dicha reforma ante estos cambios tecnológicos.</p>
+<p>Por un lado, la IA Generativa trae la promesa de acelerar el descubrimiento científico. Ya en el mes de octubre OpenAI ha publicado la resolución de más de 370 problemas matemáticos (<strong>Chang y Roberts</strong>, 2026) y se anima incluso a invitar a académicos a seguir avanzando en la resolución de IA supervisada (<strong>OpenAI</strong>, 2026). Pero claro, sólo en las áreas que no requieran trabajo de campo o se muevan en el entorno digital. Por otro lado, incluso en aquellos aspectos transversales más básicos como son la escritura académica o el análisis cuantitativo de datos, pueden surgir serios problemas de integridad (<strong>Cohen y Moher</strong>, 2025) como de capacidad de los propios investigadores para desarrollar discursos académicos coherentes (<strong>Gönülal, Güçlü y Salih Güçlü</strong>, 2026). Y lo más preocupante de cara a la evaluación, supone una producción a escala industrial de propuestas de investigación, que deben ser supervisadas por alguien.</p>
+<p>&nbsp;<strong>2. Los cambios que trae la IA</strong></p>
+<p>Aquí nos centramos en tres aspectos principalmente, intentando ver tanto lo bueno como lo malo:</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Abaratamiento de la producción científica.</strong> Tal vez el más obvio e inmediato. La capacidad de la IA generativa para producir texto (sea inteligible o no) es ilimitada. Esto tiene consecuencias positivas y negativas. El nivel de inglés de los no angloparlantes ha pegado un subidón tremendo en un tiempo récord. La capacidad de estos sistemas para estructurar, ordenar y dotar de claridad a textos e ideas caóticos y confusos también es evidente. Esto amplifica nuestra capacidad de comunicación (escrita, eso sí) y facilita nuestra integración en la conversación global de la ciencia. Sin embargo, también potencia la producción de trabajos formalmente impecables de muy dudosa calidad que pueden pasar por los filtros de la evaluación y acabar siendo publicados.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Aceleración de los descubrimientos e hiperproductividad.</strong> Intentando ver el vaso medio lleno, aquí nos hacemos eco de los movimientos más recientes que está teniendo la <strong>European Research Council</strong>, que ya desde un primer momento abrazó el uso de la IA generativa como herramienta para potenciar y acelerar los procesos de descubrimiento científico (<strong>European Research Council</strong>, 2023). Obviamente se incluye en dicho comunicado el requerimiento de responsabilidad por el investigador que firma los trabajos y las ideas que en ellos se plasmen. Sin embargo, mientras sí que permite ‘vitaminar’ la capacidad de los investigadores para generar ciencia de primer nivel, indica claramente la prohibición de usar la IA generativa para evaluar dichas propuestas.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Crédito científico.</strong> Tal vez uno de los puntos más controvertidos y que también comenzó a hacer estragos desde el minuto uno. Ya se pronunciaron los editores y sociedades científicas para señalar que la IA generativa no puede tener la autoría de una invención. Sin embargo, está claro de que su papel es mucho más relevante en los resultados de investigación que el de una calculadora o un software avanzado de análisis de datos. En este sentido, <strong>Anderson</strong> (2026) avisa del efecto que puede tener la popularización de la IA agéntica cuando se use de manera extensa para realizar tareas de investigación prolongadas de forma autónoma. En este mismo texto habla sobre un crecimiento en la autoría única. Será interesante ver cómo su incidencia se refleja en las contribuciones para autores cada vez más comunes en las revistas gracias a la taxonomía CRediT (<strong>González</strong> et al., 2026)</p>
+<p><strong>3. ¿Qué supone esto para la evaluación?</strong></p>
+<p>Y este es el quid de la cuestión. En las últimas convocatorias de contratos posdoctorales Marie Sklodowska-Curie, se ha experimentado un crecimiento del 142% (<strong>Grove</strong>, 2026), lo que apunta a un abaratamiento en la capacidad de producir solicitudes que apunta directamente al uso de la IA. Esta avalancha de solicitudes no tardará en llegar a España, habrá que ver la nueva convocatoria de proyectos de la Agencia Estatal de Investigación cómo se da, o si la inclusión de la solicitud de proyecto en la convocatoria Ramón y Cajal reduce o no el número de solicitudes, ahora que el trabajo formal de sentarse a redactar un proyecto (sea bueno o malo) puede automatizarse en gran medida. En este sentido, apuntamos a varias implicaciones serias que afectan directamente al mundo de la evaluación.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Las fuentes de información y el peso de la cobertura.</strong> En los últimos años, la bibliometría y la evaluación han dado un cambio radical del elitismo que proclamaban <em>Web of Science</em> o <em>Scopus</em> con su selección de revistas ‘top’ a <em>OpenAlex</em> o <em>Google Scholar</em> y sus laxos filtros de indexación. Si bien esta apertura acababa con sesgos históricamente denunciados en la literatura, nada sale gratis. Muchos problemas ya están saliendo como la calidad de los metadatos o, tal vez más grave, la presencia de revistas depredadoras (que también están en <em>WoS</em> o <em>Scopus</em>). Es tal la apuesta que organizaciones tan importantes como la NWO en Países Bajos han cancelado su suscripción a <em>WoS</em> y <em>Scopus.</em> Sin embargo, a mayor abaratamiento en la producción, mayor generación de ruido pseudocientífico, por lo que una posible reacción puede ser volver a listas cerradas de revistas con ‘pedigrí’ que permitan un mayor control, con el peligro que ello entrañaría de volver a los problemas del pasado.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>La saturación del sistema de evaluación por expertos.</strong> Ya sea revistas, acreditaciones o propuestas de proyectos. El sistema de revisión por pares ha llegado ya a un punto de crisis terminal. El apabullante número de manuscritos y propuestas a revisar excede el tiempo, número y capacidad de evaluadores a revisar todo esto. Muchos hablan de la IA como solución<sup><a href="#_ftn1">[1]</a></sup>, pero tal vez apagar fuego con fuego no sea la solución más adecuada. CoARA promueve precisamente la evaluación por expertos por dos razones fundamentales: la responsabilidad y la transparencia. Si la respuesta a la hiperproducción por IA es la hiperevaluación por IA volvemos nuevamente a sistemas opacos y ciertamente irresponsables.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>El modelo de financiación de proyectos.</strong> Muy vinculado con el punto anterior, pero también afectado por otros factores como la escasez de recursos. El principal sistema de financiación de la ciencia que hemos ideado aquí y en el resto del mundo es el de la financiación por proyectos. La escasez en la financiación hace que el investigador busque distintos canales de financiación, multiplicando el tiempo que dedica a la solicitud de proyectos. Las solicitudes se multiplican gracias a la IA, pero no el número de concesiones, volviendo el proceso aún más competitivo de lo que ya era. Por ahí se habla de financiar a personas y no proyectos, introducir mecanismos de lotería o el café para todos (<strong>Rees</strong> y <strong>Wilsdon</strong>, 2026), ninguna de esas opciones pinta bien.</p>
+<p>●&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <strong>Colaboración y entrada de investigadores noveles.</strong> Un tema que me parece especialmente relevante es el del efecto en las dinámicas de colaboración que tendrá la IA Generativa. Seguramente el reemplazo laboral en la academia se resentirá en primera instancia, en los puestos técnicos y contratos predoctorales, que surgen para dar apoyo a equipos de investigación en la consecución de proyectos. Pagar 20 euros al mes por una suscripción frente a obtener financiación para contratar y luego formar y gestionar a potenciales investigadores es mucho más beneficioso en el corto plazo, pero si éste va a ser el modo de trabajar del futuro, habría que repensar la puerta de entrada a la academia de los más jóvenes que suele ser a través de este tipo de contratos.</p>
+<p><strong>4. Cerramos el chiringuito</strong></p>
+<p>Todo esto tiene implicaciones muy importantes para un sistema que está en reformas en este momento. Tal vez CoARA, tal y como se diseñó, estaba bien pensada para le contexto en el que nació. Pero está claro que muchas cosas han pasado en poco tiempo. Antes que dedicarnos a leer IA narrativa para evaluar currículos y proyectos o, peor aún, ser meros intermediarios entre IAs que hablan entre sí, convendría revisar este nuevo mundo en el que nos adentramos. Intentar mantener a flote un barco que se hunde tal vez no sea el modo más acertado. El objetivo no debe ser el de atajar los pequeños incendios que va creando la IA generativa en el corto plazo, sino pensar a medio y largo plazo para analizar hasta qué punto estos cambios ponen en crisis nuestro actual modelo de evaluación y gestión de la ciencia.</p>
+<section id="referencias" class="level1">
+<h1><strong>Referencias</strong></h1>
+<p><strong>Anderson, Martin</strong> (28 de octubre, 2026). “The Rise of the Lone Scientist Under Agentic AI”. <em>Unite.AI</em> <a href="https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/" class="uri">https://www.unite.ai/the-rise-of-the-lone-scientist-under-agentic-ai/</a></p>
+<p><strong>Chang, Kenneth; Roberts, Siobhan</strong> (6 de octubre, 2026). “OpenAI Releases Findings on 377 Math Problems, Further Roiling Field”. <em>The New York Times</em>. <a href="https://www.nytimes.com/2026/10/06/science/openai-math-problems.html" class="uri">https://www.nytimes.com/2026/10/06/science/openai-math-problems.html</a></p>
+<p><strong>EU Science &amp; Innovation</strong>. (2026, octubre 1). <em>Science, research and innovation performance of the EU 2026 (Morning sessions)</em> [Video recording]. <a href="https://www.youtube.com/watch?v=dmtMoMwEN3o" class="uri">https://www.youtube.com/watch?v=dmtMoMwEN3o</a></p>
+<p><strong>González-Salmón, Elvira; Di Césare, Victoria; Xiao, Aoxia; Robinson-Garcia, Nicolas</strong> (2026). “Beyond authorship: Analyzing disciplinary differences of contribution statements using the CRediT taxonomy”. <em>Scientometrics</em>, 131, 1415-1436. https://doi.org/10.1007/s11192-026-05582-5</p>
+<p><strong>Grove, Jack</strong> (2026, abril 27). “Research funders ‘flooded with AI-assisted applications’”. <em>Times Higher Education (THE)</em>. https://www.timeshighereducation.com/news/research-funders-flooded-ai-assisted-applications</p>
+<p><strong>OpenAI</strong> (26 de octubre, 2026). <em>Colaborar con las comunidades académicas para construir conocimiento científico</em>. <a href="https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode" class="uri">https://openai.com/es-419/index/building-scientific-understanding-with-academic-communities/?st_source=ai_mode</a></p>
+<p><strong>Pérez Colomé, Jordi</strong> (10 de febrero, 2023). “‘No estoy como una chota, Pedro Sánchez tiene barba’. La inteligencia artificial de Bing pierde los papeles”. <em>El País</em>. <a href="https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html" class="uri">https://elpais.com/tecnologia/2023-02-10/no-estoy-como-una-chota-pedro-sanchez-tiene-barba-pruebo-la-nueva-inteligencia-artifical-de-microsoft-y-pierde-los-papeles.html</a></p>
+<p><strong>Rees, Geraint; Wilsdon, James</strong> (2026). “Could agentic AI topple grant-funding systems?” <em>Nature, 652</em>(8112), 1119-1121. <a href="https://doi.org/10.1038/d41586-026-01297-y" class="uri">https://doi.org/10.1038/d41586-026-01297-y</a></p>
+<p><sup><a href="#_ftnref1">[1]</a></sup> Increíble la herramienta de <em>Deep Review</em> &nbsp;de Google: <a href="https://research.google/deepreview/" class="uri">https://research.google/deepreview/</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/elrobin\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<a href="http://www.github.com/elrobin">Nicolas Robinson-Garcia</a> ©
+<script>document.write(new Date().getFullYear())</script>
+</div>   
+    <div class="nav-footer-center">
+<p>Built with <a href="https://quarto.org">Quarto</a>. Design customised from the <a href="https://github.com/drganghe/quarto-academic-website-template">Quarto Academic Website Template</a> by <a href="http://drganghe.github.io">Dr.&nbsp;Gang He</a></p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/elrobin" target="_blank">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/nrobinsongarcia.bsky.social" target="_blank">
+<p><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="../../posts.xml" target="_blank">
+      <i class="bi bi-rss" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
