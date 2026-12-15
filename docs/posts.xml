@@ -16,8 +16,174 @@
 <height>123</height>
 <width>144</width>
 </image>
-<generator>quarto-1.8.25</generator>
-<lastBuildDate>Wed, 09 Dec 2026 23:00:00 GMT</lastBuildDate>
+<generator>quarto-1.5.57</generator>
+<lastBuildDate>Mon, 14 Dec 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Tsunami bibliográfico, la IA inunda los repositorios</title>
+  <dc:creator>D. Torres-Salinas; N. Robinson-Garcia</dc:creator>
+  <link>https://elrobin.github.io/posts/2026-12-15-tsunami-bibliografico/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="demasiado-texto-con-ia" class="level1">
+<h1>1. Demasiado texto con IA</h1>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="https://unsplash.com/photos/a-sign-on-a-pole-rEmiMpHaY1g?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditShareLink"><img src="https://elrobin.github.io/posts/2026-12-15-tsunami-bibliografico/tsunami-front.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Photo by Bernard Hermant on Unsplash"></a></p>
+</figure>
+</div>
+<figcaption>Photo by Bernard Hermant on Unsplash</figcaption>
+</figure>
+</div>
+<p>Hoy en día escribir es una actividad en decadencia. Automatizada. Las consecuencias las sufrimos a diario. Nos pasamos el día leyendo correos interminables, muy educados y tal vez algo largos, que nuestros colegas más perezosos han generado con IA, o corrigiendo ejercicios de estudiantes reducidos al automatismo de copiar y pegar el resultado de un prompt. En la academia es más de lo mismo. Aquí son las respuestas del Claude de nuestro compañero de despacho las que tenemos que digerir, evaluando manuscritos con títulos formalmente perfectos pero aburridos en la práctica e intentando seguir lógicas delirantes. Y la redes ¡ay las redes! El mejor ejemplo es LinkedIn, donde profes luchan por un poquito de likes alimentando al monstruo digital con reflexiones prefabricadas y un exceso de emoticonos edulcorados con IA. Todo el mundo escribe, todo el mundo publica y todo el mundo es responsable del internet basura del futuro.</p>
+<p>Esta obsesión por producir no es única de los académicos. Escribir un libro cada vez tiene menos mérito. Ya todos publican libros. No hace falta ni tener ideas muy claras, cógete AIWriteBook [1], dale una idea tan estúpida como “un hombre pasea por la calle, se le cae un lápiz y un gato lo encuentra y decide matarlo”, pídele que te cree un libro de cocina y en la Figura 1 puedes ver el resultado.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://elrobin.github.io/posts/2026-12-15-tsunami-bibliografico/libro-recetas.png" class="img-fluid figure-img"></p>
+<figcaption>Figura 1. Sinopsis de un libro de cocina generado con IAWriteBook por uno de los autores.</figcaption>
+</figure>
+</div>
+<p>Así se entiende que la producción de libros autopublicados en EE.UU haya crecido 43,5% entre 2022 y 2025 (Milliot, 2026). Así se entiende la cacería al impostor a la que últimamente se lanza todo premio literario de prestigio dirigido a autores noveles. Todo texto nuevo es sospechoso de haber sido generado por Inteligencia Artificial. Cabe preguntarse cuánto de todo esto es leído alguna vez por alguien, incluyendo el supuesto autor. Nos aproximamos a un horizonte donde internet será un único e inmenso hipertexto generado por algoritmos que nadie consulta. A las voces que animan a “alimentar” a la IA para que produzca información más completa y veraz (Aguillo, 2026), cabe preguntar hasta qué punto es razonable delegar en una nueva tecnología el pensamiento crítico y la capacidad de decidir qué contar. El problema no es que los chatbots sean la nueva puerta de entrada al conocimiento, el problema es la consolidación de una nueva brecha cultural en la que sectores privilegiados pagarán suscripciones para leer contenido de calidad, artículos bien curados, profundos y rigurosos, redactados por mentes humanas, mientras las clases sociales con menos recursos se educarán consumiendo el pensamiento enlatado y no supervisado que escupe una inteligencia artificial.</p>
+</section>
+<section id="demasiada-ciencia-con-ia" class="level1">
+<h1>2. Demasiada ciencia con IA</h1>
+<p>Ya lo comentamos anteriormente en otra nota (Robinson-García &amp; Torres-Salinas, 2026), en &nbsp;la investigación científica, medimos nuestra capacidad para generar conocimiento e innovar a través de la evidencia documental que vamos dejando de nuestra actividad científica. Sin embargo, lo que estamos viviendo hoy es que esa evidencia documental ya no refleja nuestra actividad académica. Ya es posible, ya está aquí; ya es posible automatizar y generar manuscritos científicos con una mínima intervención humana. Hoy, cualquier persona, sin importar su nivel técnico, es capaz de producir brillantes teorías, manuales técnicos formalmente impecables, propuestas de proyectos de investigación o artículos completos listos para enviar a una revista. Obviamente, no es necesario para los supuestos autores de estos trabajos entender ni una palabra de lo que allí se diga.</p>
+<p>Hace poco lo comentábamos mientras tomábamos un café. Hablábamos de pequeños ejemplos cotidianos, pero reveladores. La revista Research Evaluation está alcanzando un nivel insostenible de saturación. La revista es gestionada por tres co-editores que se reparten a partes iguales. Nicolás gestionó en 2025 un total de 114 manuscritos originales. Este año (y aún no ha acabado), lleva ya 259 manuscritos originales, un incremento de más del 127 %. Por su parte, Daniel gestiona una convocatoria de proyectos de investigación del plan propio de la universidad. El año pasado recibieron 8 propuestas. Este año han recibido 40. Es más que evidente en ambos casos, que los textos recibidos están plagados de IA, en algunos al 100 %. Son propuestas que se generan a golpe de clic pero que alguien debe leer, juzgar y justificar. Son metodológicamente impecables, pero extrañamente absurdas, vacías de fondo. Un poco, como las películas de Almodóvar.</p>
+<p>Tabla 1. Datos de nuevos envíos a los repositorios de Figshare, arXiv y BioRxiv, así como de todas las fuentes identificadas como repositorios según OpenAlex</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Repositorio / Fuente</strong></td>
+<td><strong>2025</strong></td>
+<td><strong>2026</strong></td>
+<td><strong>Variación Absoluta</strong></td>
+<td><strong>Crecimiento (%)</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Figshare</strong></td>
+<td>48.279</td>
+<td>162.876</td>
+<td>+114.597</td>
+<td>+237,36%</td>
+</tr>
+<tr class="odd">
+<td><strong>arXiv</strong></td>
+<td>125.376</td>
+<td>297.505</td>
+<td>+172.129</td>
+<td><strong>+137,29%</strong></td>
+</tr>
+<tr class="even">
+<td><strong>bioRxiv</strong></td>
+<td>28.543</td>
+<td>40.389</td>
+<td>+11.846&nbsp;</td>
+<td>+41,50%&nbsp;</td>
+</tr>
+<tr class="odd">
+<td><strong>Subtotal (3 fuentes)</strong></td>
+<td><strong>202.198</strong></td>
+<td><strong>500.770</strong></td>
+<td>+298.572&nbsp;</td>
+<td><strong>+147,66%</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Total Repositorios (OpenAlex)</strong></td>
+<td><strong>4.800.478</strong></td>
+<td><strong>25.770.128</strong></td>
+<td>20.969.650&nbsp;</td>
+<td>+436,82%&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p>Esto que vemos de manera anecdótica parece ser la nueva norma más que una excepción. En la Tabla 1 mostramos cómo se ha disparado el crecimiento de tres de los principales repositorios en lo que llevamos de 2026 frente al año pasado. Lo más sorprendente es el crecimiento total en los repositorios que es más de cuatro veces superior a 2025. También es interesante observar el crecimiento más lineal y especializado de bioRxiv (40.389; +41,50%), donde la necesidad de hacer trabajo de campo limita el impacto (al menos en la producción masiva) de la IA generativa.</p>
+<p>Pero como suele suceder con la bibliometría, las cifras deben leerse con cautela especialmente por posibles desfases temporales del OAI-PMH que distorsionen la medición de producción científica real. Para contrastar, hemos consultado Zenodo directamente y analizado la evolución de envíos entre 2020 y 2026. En la Tabla 2 observamos una radiografía empírica incontestable del impacto de la inteligencia artificial generativa en la ciencia abierta, mostrando cómo una tendencia de crecimiento con incrementos sostenidos cercanos al 19% anual hasta alcanzar los 398.397 depósitos en 2022 derivó en una verdadera hiperinflación de registros tras la irrupción de los modelos de lenguaje. La aceleración se hace patente con la popularización de las interfaces conversacionales, escalando a 644.599 envíos en 2024, para terminar disparándose de forma hiperbólica hasta los 1.570.157 registros en 2026 en plena era de la IA agéntica (+67,58% en el último año y un vertiginoso +294,12% desde 2022).</p>
+<p>Tabla 2. Detalle de los datos de envíos de Zenodo</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 58%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td><strong>Año</strong></td>
+<td><strong>Envíos&nbsp;Zenodo</strong></td>
+<td><strong>Hito Tecnológico / Contexto IA</strong></td>
+</tr>
+<tr class="even">
+<td>2020</td>
+<td>277.930</td>
+<td>Lanzamiento de GPT-3 (Inicio de los grandes modelos de lenguaje masivos)</td>
+</tr>
+<tr class="odd">
+<td>2021</td>
+<td>334.562</td>
+<td>Evolución Multimodal (Surgimiento de DALL-E y primeros modelos de difusión)</td>
+</tr>
+<tr class="even">
+<td>2022</td>
+<td>398.397</td>
+<td>Inicia ChatGPT (Lanzamiento público y democratización del chat generativo)</td>
+</tr>
+<tr class="odd">
+<td>2023</td>
+<td>475.820</td>
+<td>Despliegue de GPT-4 y eclosión Open Source (Revolución de la familia LLaMA)</td>
+</tr>
+<tr class="even">
+<td>2024</td>
+<td>644.599</td>
+<td>Popularización Chats (Integración en el flujo académico)</td>
+</tr>
+<tr class="odd">
+<td>2025</td>
+<td>936.948</td>
+<td>Modelos Razonamiento Avanzado (Capacidad sintética de cálculo y análisis complejo)</td>
+</tr>
+<tr class="even">
+<td>2026</td>
+<td>1.570.157</td>
+<td>IA Agéntica (Agentes autónomos ejecutando depósitos, scripts y flujos vía API)</td>
+</tr>
+</tbody>
+</table>
+<p>Anderson (2025) habla de este crecimiento como un paso previo a lo que en otros entornos se concebiría como un ataque DDoS a la comunidad científica consecuencia del crecimiento desbocado de papers generados con IA y se hace eco de la denuncia creciente de muchos investigadores pidiendo para con este crecimiento irreflexivo y carente de valor de manuscritos pseudoacadémicos. Porque más allá del volumen, está la calidad y la aportación real que hacen estos estudios a la generación de nuevo conocimiento científico. Gran parte de estos nuevos manuscritos son revisiones bibliográficas con análisis superficiales y de escaso valor añadido.</p>
+</section>
+<section id="coda-final" class="level1">
+<h1>3. Coda final</h1>
+<p>La conclusión es inevitable, estamos saturando el sistema científico a una velocidad superior a nuestra capacidad de respuesta. En muy poco tiempo será humanamente imposible evaluarlo todo. Si queremos mantener el sistema actual de producción científica, el futuro es una paradoja inevitable y absurda: o delegamos la evaluación en las máquinas, o el sistema colapsa. De seguir así, llegaríamos al punto en que los algoritmos valorarán el mismo conocimiento que ellos mismos han producido, algo que parece técnicamente poco deseable (Kong y otros, 2026).</p>
+<p>No vamos a seguir insistiendo, los datos son significativos, está claro que acabaremos ahogados en la playa. Sobre las consecuencias de esto, aparte de un poquito de Síndrome de Fatiga por Infoxicación, nos enfrentamos a miles de textos que tienden a carecer de análisis crítico, contexto y estructura original, llenos de recopilaciones superficiales con patrones de escritura repetitivos y homogéneos. Es decir, de dudosa contribución científica: simplemente texto y mapas. Lo peor de todo esto es que en el futuro será extremadamente difícil distinguir las contribuciones reales del ruido generado por contenido automatizado. Imaginamos que con este panorama tendrán mucho que decir en las bibliotecas y en los organismos de evaluación, donde alguien se tendrá que poner a pensar.</p>
+<p>Desde Granada, esperando la siguiente ola, esto es todo.</p>
+</section>
+<section id="referencias" class="level1">
+<h1>4. Referencias</h1>
+<p>Aguillo, Isidro (3 de noviembre, 2026). “IA: la ruina de la ciencia y la cultura española y en español”. <em>ThinkEPI</em>. <a href="https://listserv.rediris.es/cgi-bin/wa?A2=IWETEL;6bde4bac.2611a&amp;S=" class="uri">https://listserv.rediris.es/cgi-bin/wa?A2=IWETEL;6bde4bac.2611a&amp;S=</a></p>
+<p>Anderson, Martin (17 de octubre, 2025). “The ‘Survey Paper DDos Attack’ That’s Overwhelming Scientific Research”. <em>Unite.AI</em> <a href="https://urldefense.com/v3/__https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH4dGsLeU$" title="https://urldefense.com/v3/__https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH4dGsLeU$">https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/</a></p>
+<p>Kong, Weiyi; Lai, Shiyang, Lai; Piao, Jinghua; Evans, James (2026). “Multi-large language model systems exhibit robust semantic collapse”. <em>Nature Machine Intelligence</em>. <a href="https://urldefense.com/v3/__https://doi.org/10.1038/s42256-026-01345-2__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHCH4VWA0$" title="https://urldefense.com/v3/__https://doi.org/10.1038/s42256-026-01345-2__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHCH4VWA0$">https://doi.org/10.1038/s42256-026-01345-2</a></p>
+<p>Milliot, Jim (16 de marzo, 2026). “Book Output Topped Four Million in 2025”. <em>Publishers</em> <em>Weekly</em>, <a href="https://urldefense.com/v3/__https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHtSrYc-A$" title="https://urldefense.com/v3/__https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHtSrYc-A$">https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html</a>&nbsp;</p>
+<p><strong>Notas</strong><br>
+[1] <a href="https://urldefense.com/v3/__https://aiwritebook.com/en/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH44W0nCc$" title="https://urldefense.com/v3/__https://aiwritebook.com/en/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH44W0nCc$">https://aiwritebook.com/en/</a></p>
+
+
+</section>
+
+ ]]></description>
+  <category>gibberish</category>
+  <guid>https://elrobin.github.io/posts/2026-12-15-tsunami-bibliografico/</guid>
+  <pubDate>Mon, 14 Dec 2026 23:00:00 GMT</pubDate>
+</item>
 <item>
   <title>La evaluación en los tiempos de la IA Generativa</title>
   <dc:creator>N. Robinson-Garcia; D. Torres-Salinas</dc:creator>
@@ -106,6 +272,9 @@
 <p>Also some pics from Stellenbosch:</p>
 <section id="gallery" class="level2">
 <h2 class="anchored" data-anchor-id="gallery">Gallery</h2>
+<div>
+
+</div>
 <div class="quarto-layout-panel" data-layout-ncol="5">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 20.0%;justify-content: center;">
@@ -205,7 +374,7 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Más información
+Más información
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -238,7 +407,7 @@
 <figure class="figure">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="https://unsplash.com/@xxgkz"><img src="https://elrobin.github.io/posts/2026-09-25-mobilis/people-travelling.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img"></a></p>
+<p><a href="https://unsplash.com/@xxgkz"><img src="https://elrobin.github.io/posts/2026-09-25-mobilis/people-travelling.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Photo by 姚 忠兵 on Unsplash"></a></p>
 </figure>
 </div>
 <figcaption>Photo by 姚 忠兵 on Unsplash</figcaption>
@@ -249,13 +418,13 @@
 <section id="summary-of-the-project" class="level1">
 <h1>Summary of the project</h1>
 <p>The overall objective of MOBILIS is to produce new knowledge and insights on the interaction and dynamics of research career networks and international research careers in EU countries, their role in shaping international collaboration and how policy can support improved research careers and their impact in the European Research Area (ERA). Key EU policy documents emphasize the importance of international research careers for the ERA and of creating conditions that both improve the attractiveness of research careers in the EU and their benefits for the EU Research &amp; Innovation (R&amp;I) ecosystem. These stress the need to monitor research careers, improve recruitment and working conditions, develop infrastructure and to promote intersectoral research careers. To address these needs, MOBILIS will utilize a systems-based, multi-methods approach focusing on four specific objectives that frame and guide the work in the project. First, MOBILIS will will combine large data sources (e.g., ORCID, CORDIS, Dimensions, OpenAlex), scientometric applications, and advanced data modelling and analytics to map and monitor international flows of researchers, their knowledge, skills, resources, and careers. Second, MOBILIS will launch large-scale surveys to identify and quantify the factors shaping attraction, retention, career progression, and sectoral mobility of international researchers in the EU. Third, MOBILIS will analyse how international researchers in the EU influence knowledge flows, research collaboration, and research career trajectories. Fourth, based on project results, MOBILIS will develop policy rec-ommendations to improve the attractiveness of research careers in the EU.</p>
-<div class="callout callout-style-simple callout-important no-icon callout-empty-content callout-titled">
+<div class="callout callout-style-simple callout-important no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span><a href="https://cordis.europa.eu/project/id/101334241">MORE INFORMATION ON THE PROJECT</a>
+<a href="https://cordis.europa.eu/project/id/101334241">MORE INFORMATION ON THE PROJECT</a>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -298,7 +467,7 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Slides and recording of the seminar are available
+Slides and recording of the seminar are available
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -340,7 +509,7 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span>Slides and recording of the seminar are available
+Slides and recording of the seminar are available
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -564,13 +733,13 @@ Lamont, Michèle. 2009. <em>How Professors Think</em>. Harvard University Press.
 </div>
 <p>Last Monday I had the chance to participate as an invited speaker in the I International Edition of the <a href="https://www.bibliometrix.org/home/index.php/school/sssm-2025/sssm2023-description"><strong>Summer School in Science Mapping</strong></a> organized by research team led by Massimo Aria and Corrado Cuccurullo. These are the people behind the wonderful R package <a href="https://www.bibliometrix.org/home/index.php">Bibliometrix</a>, and now also <a href="https://github.com/massimoaria/tall">TaLL</a> (for text analysis). It is a really nice and smart group of people, doing a fantastic job on the development of tools that can be used both, for people with and w/o programming skills. I have been in touch with them for several years, as we have invited them in several occasions to the ESSS to introduce students to their software, and even Dani created a <a href="https://www.youtube.com/watch?v=CoRcJg15XVA">videotutorial in Spanish</a> for the Biblioshiny interface and I’ve used it for my <a href="https://zenodo.org/records/7556999">teaching</a>.</p>
 <p>In this occasion I was invited to talk about <strong>Altmetrics and Open Science</strong>, based on previous lectures I periodically give at the ESSS. I took the occasion to improve my materials, update them and improve the narrative. The lecture went well with an interesting follow up given the multidisciplinary background of the students.</p>
-<div class="callout callout-style-default callout-tip callout-empty-content callout-titled">
+<div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span><a href="https://doi.org/10.5281/zenodo.15658289">Download the slides here</a>
+<a href="https://doi.org/10.5281/zenodo.15658289">Download the slides here</a>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -601,13 +770,13 @@ Lamont, Michèle. 2009. <em>How Professors Think</em>. Harvard University Press.
 <p><img src="https://elrobin.github.io/posts/30-05-2025/images/portada.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
 </figure>
 </div>
-<div class="callout callout-style-default callout-important callout-empty-content callout-titled">
+<div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Important</span><a href="https://zenodo.org/records/15551106">Download here</a>
+<a href="https://zenodo.org/records/15551106">Download here</a>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -842,7 +1011,7 @@ Whitley, Richard. 2000. <em>The Intellectual and Social Organization of the Scie
 <figure class="figure">
 <div class="quarto-figure quarto-figure-left">
 <figure class="figure">
-<p><a href="https://www.nature.com/articles/d41586-018-06185-8"><img src="https://elrobin.github.io/posts/24-11-2024/multiauthorship.png" class="img-fluid quarto-figure quarto-figure-left figure-img" width="423"></a></p>
+<p><a href="https://www.nature.com/articles/d41586-018-06185-8"><img src="https://elrobin.github.io/posts/24-11-2024/multiauthorship.png" class="img-fluid quarto-figure quarto-figure-left figure-img" width="423" alt="Illustration from Davis Parkins, Source: Nature"></a></p>
 </figure>
 </div>
 <figcaption>Illustration from Davis Parkins, Source: Nature</figcaption>

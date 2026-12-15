@@ -26,16 +26,16 @@ Opinion pieces and other non-academic outputs as well as news stories in which e
 
 **Selected pieces**
 
+- [Why local research is hard to identify and reward](https://blogs.lse.ac.uk/impactofsocialsciences/2026/12/11/why-local-research-is-hard-to-identify-and-reward/) | LSE Impact Blog, Dec 11, 2026
 - [Luces y sombras del uso de la paridad de género en ciencia como indicador](https://nadaesgratis.es/admin/luces-y-sombras-del-uso-de-la-paridad-de-genero-en-ciencia-como-indicador) | Nada es Gratis, Nov 14, 2024
 - [La bibliometría forense y Los Hombres de Paco](https://thinkepi.scimagoepi.com/index.php/ThinkEPI/article/view/91637) | ThinkEPI, Mar, 2024
-- [Is there a standard research career? The unintended consequences of task specialisation in science](https://blogs.lse.ac.uk/impactofsocialsciences/2021/02/01/is-there-a-standard-research-career-the-unintended-consequences-of-task-specialisation-in-science/) | LSE Impact Blog, February 1, 2021
 
 **Featured elsewhere**
 
+- [A ten-year drive to credit authors for their work — and why there’s still more to do](https://www.nature.com/articles/d41586-025-03860-5). Nature, Nov 24, 2025.
 - [ORCID Celebrates Open Access Week with Release of Public Data File](https://info.orcid.org/orcid-celebrates-open-access-week-with-release-of-public-data-file/). ORCID, October 24, 2023
-- Scientists at odds on Utrecht University reforms to hiring and promotion criteria. Nature Index, August 9, 2021.
+- [Scientists at odds on Utrecht University reforms to hiring and promotion criteria](https://www.nature.com/nature-index/news/scientists-argue-over-use-of-impact-factors-for-evaluating-research). Nature Index, August 9, 2021.
 - [Scientists are drowning in COVID-19 papers. Can new tools keep them afloat?](https://www.science.org/content/article/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat) Science May 14, 2020.
-- [Migrating researchers are cited the most](https://doi.org/10.1126/science.aaq1218). Science, Oct 4, 2017.
 
 <p style="text-align: right;">
 [Full list of op eds and news features →](public_out.qmd)

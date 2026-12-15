@@ -1,0 +1,75 @@
+---
+title: "Tsunami bibliográfico, la IA inunda los repositorios"
+author: "D. Torres-Salinas; N. Robinson-Garcia"
+date: 2026-12-15
+categories: [gibberish]
+---
+
+# 1. Demasiado texto con IA
+
+[![Photo by Bernard Hermant on Unsplash](tsunami-front.jpg){fig-align="center"}](https://unsplash.com/photos/a-sign-on-a-pole-rEmiMpHaY1g?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink)
+
+Hoy en día escribir es una actividad en decadencia. Automatizada. Las consecuencias las sufrimos a diario. Nos pasamos el día leyendo correos interminables, muy educados y tal vez algo largos, que nuestros colegas más perezosos han generado con IA, o corrigiendo ejercicios de estudiantes reducidos al automatismo de copiar y pegar el resultado de un prompt. En la academia es más de lo mismo. Aquí son las respuestas del Claude de nuestro compañero de despacho las que tenemos que digerir, evaluando manuscritos con títulos formalmente perfectos pero aburridos en la práctica e intentando seguir lógicas delirantes. Y la redes ¡ay las redes! El mejor ejemplo es LinkedIn, donde profes luchan por un poquito de likes alimentando al monstruo digital con reflexiones prefabricadas y un exceso de emoticonos edulcorados con IA. Todo el mundo escribe, todo el mundo publica y todo el mundo es responsable del internet basura del futuro.
+
+Esta obsesión por producir no es única de los académicos. Escribir un libro cada vez tiene menos mérito. Ya todos publican libros. No hace falta ni tener ideas muy claras, cógete AIWriteBook \[1\], dale una idea tan estúpida como “un hombre pasea por la calle, se le cae un lápiz y un gato lo encuentra y decide matarlo”, pídele que te cree un libro de cocina y en la Figura 1 puedes ver el resultado.
+
+![Figura 1. Sinopsis de un libro de cocina generado con IAWriteBook por uno de los autores.](libro-recetas.png){fig-align="center"}
+
+Así se entiende que la producción de libros autopublicados en EE.UU haya crecido 43,5% entre 2022 y 2025 (Milliot, 2026). Así se entiende la cacería al impostor a la que últimamente se lanza todo premio literario de prestigio dirigido a autores noveles. Todo texto nuevo es sospechoso de haber sido generado por Inteligencia Artificial. Cabe preguntarse cuánto de todo esto es leído alguna vez por alguien, incluyendo el supuesto autor. Nos aproximamos a un horizonte donde internet será un único e inmenso hipertexto generado por algoritmos que nadie consulta. A las voces que animan a “alimentar” a la IA para que produzca información más completa y veraz (Aguillo, 2026), cabe preguntar hasta qué punto es razonable delegar en una nueva tecnología el pensamiento crítico y la capacidad de decidir qué contar. El problema no es que los chatbots sean la nueva puerta de entrada al conocimiento, el problema es la consolidación de una nueva brecha cultural en la que sectores privilegiados pagarán suscripciones para leer contenido de calidad, artículos bien curados, profundos y rigurosos, redactados por mentes humanas, mientras las clases sociales con menos recursos se educarán consumiendo el pensamiento enlatado y no supervisado que escupe una inteligencia artificial.
+
+# 2. Demasiada ciencia con IA
+
+Ya lo comentamos anteriormente en otra nota (Robinson-García & Torres-Salinas, 2026), en  la investigación científica, medimos nuestra capacidad para generar conocimiento e innovar a través de la evidencia documental que vamos dejando de nuestra actividad científica. Sin embargo, lo que estamos viviendo hoy es que esa evidencia documental ya no refleja nuestra actividad académica. Ya es posible, ya está aquí; ya es posible automatizar y generar manuscritos científicos con una mínima intervención humana. Hoy, cualquier persona, sin importar su nivel técnico, es capaz de producir brillantes teorías, manuales técnicos formalmente impecables, propuestas de proyectos de investigación o artículos completos listos para enviar a una revista. Obviamente, no es necesario para los supuestos autores de estos trabajos entender ni una palabra de lo que allí se diga.
+
+Hace poco lo comentábamos mientras tomábamos un café. Hablábamos de pequeños ejemplos cotidianos, pero reveladores. La revista Research Evaluation está alcanzando un nivel insostenible de saturación. La revista es gestionada por tres co-editores que se reparten a partes iguales. Nicolás gestionó en 2025 un total de 114 manuscritos originales. Este año (y aún no ha acabado), lleva ya 259 manuscritos originales, un incremento de más del 127 %. Por su parte, Daniel gestiona una convocatoria de proyectos de investigación del plan propio de la universidad. El año pasado recibieron 8 propuestas. Este año han recibido 40. Es más que evidente en ambos casos, que los textos recibidos están plagados de IA, en algunos al 100 %. Son propuestas que se generan a golpe de clic pero que alguien debe leer, juzgar y justificar. Son metodológicamente impecables, pero extrañamente absurdas, vacías de fondo. Un poco, como las películas de Almodóvar.
+
+Tabla 1. Datos de nuevos envíos a los repositorios de Figshare, arXiv y BioRxiv, así como de todas las fuentes identificadas como repositorios según OpenAlex
+
+|  |  |  |  |  |
+|----------------|--------------|--------------|--------------|--------------|
+| **Repositorio / Fuente** | **2025** | **2026** | **Variación Absoluta** | **Crecimiento (%)** |
+| **Figshare** | 48.279 | 162.876 | +114.597 | +237,36% |
+| **arXiv** | 125.376 | 297.505 | +172.129 | **+137,29%** |
+| **bioRxiv** | 28.543 | 40.389 | +11.846  | +41,50%  |
+| **Subtotal (3 fuentes)** | **202.198** | **500.770** | +298.572  | **+147,66%** |
+| **Total Repositorios (OpenAlex)** | **4.800.478** | **25.770.128** | 20.969.650  | +436,82%  |
+
+Esto que vemos de manera anecdótica parece ser la nueva norma más que una excepción. En la Tabla 1 mostramos cómo se ha disparado el crecimiento de tres de los principales repositorios en lo que llevamos de 2026 frente al año pasado. Lo más sorprendente es el crecimiento total en los repositorios que es más de cuatro veces superior a 2025. También es interesante observar el crecimiento más lineal y especializado de bioRxiv (40.389; +41,50%), donde la necesidad de hacer trabajo de campo limita el impacto (al menos en la producción masiva) de la IA generativa.
+
+Pero como suele suceder con la bibliometría, las cifras deben leerse con cautela especialmente por posibles desfases temporales del OAI-PMH que distorsionen la medición de producción científica real. Para contrastar, hemos consultado Zenodo directamente y analizado la evolución de envíos entre 2020 y 2026. En la Tabla 2 observamos una radiografía empírica incontestable del impacto de la inteligencia artificial generativa en la ciencia abierta, mostrando cómo una tendencia de crecimiento con incrementos sostenidos cercanos al 19% anual hasta alcanzar los 398.397 depósitos en 2022 derivó en una verdadera hiperinflación de registros tras la irrupción de los modelos de lenguaje. La aceleración se hace patente con la popularización de las interfaces conversacionales, escalando a 644.599 envíos en 2024, para terminar disparándose de forma hiperbólica hasta los 1.570.157 registros en 2026 en plena era de la IA agéntica (+67,58% en el último año y un vertiginoso +294,12% desde 2022).
+
+Tabla 2. Detalle de los datos de envíos de Zenodo
+
+|  |  |  |
+|---------------|---------------|------------------------------------------|
+| **Año** | **Envíos Zenodo** | **Hito Tecnológico / Contexto IA** |
+| 2020 | 277.930 | Lanzamiento de GPT-3 (Inicio de los grandes modelos de lenguaje masivos) |
+| 2021 | 334.562 | Evolución Multimodal (Surgimiento de DALL-E y primeros modelos de difusión) |
+| 2022 | 398.397 | Inicia ChatGPT (Lanzamiento público y democratización del chat generativo) |
+| 2023 | 475.820 | Despliegue de GPT-4 y eclosión Open Source (Revolución de la familia LLaMA) |
+| 2024 | 644.599 | Popularización Chats (Integración en el flujo académico) |
+| 2025 | 936.948 | Modelos Razonamiento Avanzado (Capacidad sintética de cálculo y análisis complejo) |
+| 2026 | 1.570.157 | IA Agéntica (Agentes autónomos ejecutando depósitos, scripts y flujos vía API) |
+
+Anderson (2025) habla de este crecimiento como un paso previo a lo que en otros entornos se concebiría como un ataque DDoS a la comunidad científica consecuencia del crecimiento desbocado de papers generados con IA y se hace eco de la denuncia creciente de muchos investigadores pidiendo para con este crecimiento irreflexivo y carente de valor de manuscritos pseudoacadémicos. Porque más allá del volumen, está la calidad y la aportación real que hacen estos estudios a la generación de nuevo conocimiento científico. Gran parte de estos nuevos manuscritos son revisiones bibliográficas con análisis superficiales y de escaso valor añadido.
+
+# 3. Coda final
+
+La conclusión es inevitable, estamos saturando el sistema científico a una velocidad superior a nuestra capacidad de respuesta. En muy poco tiempo será humanamente imposible evaluarlo todo. Si queremos mantener el sistema actual de producción científica, el futuro es una paradoja inevitable y absurda: o delegamos la evaluación en las máquinas, o el sistema colapsa. De seguir así, llegaríamos al punto en que los algoritmos valorarán el mismo conocimiento que ellos mismos han producido, algo que parece técnicamente poco deseable (Kong y otros, 2026).
+
+No vamos a seguir insistiendo, los datos son significativos, está claro que acabaremos ahogados en la playa. Sobre las consecuencias de esto, aparte de un poquito de Síndrome de Fatiga por Infoxicación, nos enfrentamos a miles de textos que tienden a carecer de análisis crítico, contexto y estructura original, llenos de recopilaciones superficiales con patrones de escritura repetitivos y homogéneos. Es decir, de dudosa contribución científica: simplemente texto y mapas. Lo peor de todo esto es que en el futuro será extremadamente difícil distinguir las contribuciones reales del ruido generado por contenido automatizado. Imaginamos que con este panorama tendrán mucho que decir en las bibliotecas y en los organismos de evaluación, donde alguien se tendrá que poner a pensar.
+
+Desde Granada, esperando la siguiente ola, esto es todo.
+
+# 4. Referencias
+
+Aguillo, Isidro (3 de noviembre, 2026). “IA: la ruina de la ciencia y la cultura española y en español”. *ThinkEPI*. <https://listserv.rediris.es/cgi-bin/wa?A2=IWETEL;6bde4bac.2611a&S=>
+
+Anderson, Martin (17 de octubre, 2025). “The ‘Survey Paper DDos Attack’ That’s Overwhelming Scientific Research”. *Unite.AI* [https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/](https://urldefense.com/v3/__https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH4dGsLeU$ "https://urldefense.com/v3/__https://www.unite.ai/the-survey-paper-ddos-attack-thats-overwhelming-scientific-research/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH4dGsLeU$")
+
+Kong, Weiyi; Lai, Shiyang, Lai; Piao, Jinghua; Evans, James (2026). “Multi-large language model systems exhibit robust semantic collapse”. *Nature Machine Intelligence*. [https://doi.org/10.1038/s42256-026-01345-2](https://urldefense.com/v3/__https://doi.org/10.1038/s42256-026-01345-2__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHCH4VWA0$ "https://urldefense.com/v3/__https://doi.org/10.1038/s42256-026-01345-2__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHCH4VWA0$")
+
+Milliot, Jim (16 de marzo, 2026). “Book Output Topped Four Million in 2025”. *Publishers* *Weekly*, [https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html](https://urldefense.com/v3/__https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHtSrYc-A$ "https://urldefense.com/v3/__https://www.publishersweekly.com/pw/print/20260323/99943-book-output-topped-4-million-in-2025.html__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrHtSrYc-A$") 
+
+**Notas**\
+\[1\] [https://aiwritebook.com/en/](https://urldefense.com/v3/__https://aiwritebook.com/en/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH44W0nCc$ "https://urldefense.com/v3/__https://aiwritebook.com/en/__;!!D9dNQwwGXtA!WwQH48Lw-ZDaYOFPpBnIOS-NgqvIERFpDQ-T4YMR_i_adGP_tXhvMndSYV11uJcCuW3Kj8JzNotmzTrH44W0nCc$")
