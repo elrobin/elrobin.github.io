@@ -10,8 +10,8 @@ I teach in a practical way, encouraging participation, critical thinking, and op
 
 ### Undergraduate teaching
 
-- **Análisis y Evaluación de los Sistemas de Documentación para las Empresas**. 2026-present | [Lecture notes](https://elrobin.github.io/aesde)
-- **Nuevas Tendencias en los Servicios de Información**. 2026-present
+- **Análisis y Evaluación de los Sistemas de Documentación para las Empresas**. 2026-present | [Lecture notes](https://doi.org/10.5281/zenodo.25284870)
+- **Nuevas Tendencias en los Servicios de Información**. 2026-present | [Lecture notes](https://doi.org/10.5281/zenodo.25280716)
 - **Documentación Aplicada a la Traducción**. 2020-present | [Lecture notes](https://sites.google.com/go.ugr.es/nrobinsongarcia-docencia/documentaci%C3%B3n-aplicada-a-la-traducci%C3%B3n)
 
 ### Master's teaching 
